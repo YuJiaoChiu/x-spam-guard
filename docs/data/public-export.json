@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:17:51.684Z",
+  "generatedAt": "2026-12-21T17:54:11.060Z",
   "project": "X Spam Guard",
   "stats": {
     "blacklistTotal": 823,
@@ -16,7 +16,7 @@
     "blockFailed24h": 0,
     "decisions24h": 0,
     "blockTaskPending": 1,
-    "generatedAt": "2026-12-21T07:17:51.610Z"
+    "generatedAt": "2026-12-21T17:54:10.989Z"
   },
   "blacklist": [
     {
